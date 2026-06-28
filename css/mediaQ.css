@@ -1,0 +1,242 @@
+@media screen and (max-width: 640px) {
+    #navbar .nav 
+    {
+        flex-direction: column;
+        gap: 15px;
+    }
+    #navbar .nav ul {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+    #header .header-section .header-img,
+    #header .header-section .header-title
+    {
+        width: 100%;
+    }
+    #header .header-section .header-title
+    {
+        margin-bottom: 30px;
+    }
+    #header .header-section .header-title h1
+    {
+    font-size: 42px;
+    font-weight: 900;
+    }
+    #header .header-section .header-title .btn
+    {
+        gap: 5px;
+    }
+    #articles .article .article-section
+    {
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+    #articles .article .list-section
+    {
+        width: 100%;
+    }
+    #author .author .author-card .card
+    {
+        margin-bottom: 20px;
+        width: 100%;
+    }
+    #community .community .community-content .ourUs
+    {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    #community .community .community-content .comments
+    {
+        width: 100%;
+    }
+    #footer .footer .footer-content .review
+    {
+        width: 100%;
+    }
+    #footer .footer .footer-content .categories
+    {
+        width: 100%;
+    }
+    #footer .footer .footer-content .subscribe
+    {
+        width: 100%;
+    }
+    #footer .footer .copyright
+    {
+        display: block;
+        text-align: center;
+    }
+    #footer .footer .copyright p
+    {
+        font-size: 12px;
+    }
+    #footer .footer .copyright div
+    {
+        font-size: 10px;
+        width: fit-content;
+        margin: 0 auto;
+    }
+}
+@media screen and (min-width: 640px) and (max-width: 768px){
+    #navbar .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    #navbar .nav ul {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+    #header .header-section .header-img,
+    #header .header-section .header-title
+    {
+        width: 100%;
+    }
+    #header .header-section .header-title
+    {
+        margin-bottom: 30px;
+    }
+    #header .header-section .header-title h1
+    {
+    font-size: 42px;
+    font-weight: 900;
+    }
+    #header .header-section .header-title .btn
+    {
+        gap: 5px;
+    }
+    #articles .article .article-section
+    {
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+    #articles .article .list-section
+    {
+        width: 100%;
+    }
+        #author .author .author-card .card
+    {
+        margin-bottom: 20px;
+        width: 100%;
+    }
+        #community .community .community-content .ourUs
+    {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    #community .community .community-content .comments
+    {
+        width: 100%;
+    }
+    #footer .footer .footer-content .review
+    {
+        width: 100%;
+    }
+    #footer .footer .footer-content .categories
+    {
+        width: 50%;
+    }
+    #footer .footer .footer-content .subscribe
+    {
+        width: 50%;
+    }
+    #footer .footer .copyright
+    {
+        display: block;
+        text-align: center;
+    }
+    #footer .footer .copyright p
+    {
+        font-size: 12px;
+    }
+    #footer .footer .copyright div
+    {
+        font-size: 10px;
+        width: fit-content;
+        margin: 0 auto;
+    }
+}
+@media screen and (min-width: 768px) and (max-width: 1024px){
+    #navbar .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    #navbar .nav ul {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+    #header .header-section .header-img,
+    #header .header-section .header-title
+    {
+        width: 100%;
+    }
+    #header .header-section .header-title
+    {
+        margin-bottom: 30px;
+    }
+    #header .header-section .header-title h1
+    {
+    font-size: 42px;
+    font-weight: 900;
+    }
+    #header .header-section .header-title .btn
+    {
+        gap: 5px;
+    }
+    #articles .article .article-section
+    {
+        width: 100%;
+        margin-bottom: 2rem;
+    }
+    #articles .article .list-section
+    {
+        width: 100%;
+    }
+    #author .author .author-card .card
+    {
+        width: 48%;
+    }
+    #author .author .author-card .card:first-child
+    {
+        margin-bottom: 20px;
+        margin-right: 20px;
+    }
+        #community .community .community-content .ourUs
+    {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    #community .community .community-content .comments
+    {
+        width: 100%;
+    }
+    #footer .footer .footer-content .review
+    {
+        width: 100%;
+    }
+    #footer .footer .footer-content .categories
+    {
+        width: 50%;
+    }
+    #footer .footer .footer-content .subscribe
+    {
+        width: 50%;
+    }
+    #footer .footer .copyright
+    {
+        display: block;
+        text-align: center;
+    }
+    #footer .footer .copyright p
+    {
+        font-size: 12px;
+    }
+    #footer .footer .copyright div
+    {
+        font-size: 10px;
+        width: fit-content;
+        margin: 0 auto;
+    }
+}
